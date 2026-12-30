@@ -14,51 +14,63 @@
 const galaxies = [
   {
     id: "she",
-    label: "she",
-    description: "poems about people who stayed long enough to become words",
+    label: "ಅbsurdity & she",
+    description: "The beautiful absurdity of imagining someone I may have never met!",
   },
   {
-    id: "cosmos",
-    label: "cosmos",
-    description: "the universe, existence, and everything in between",
+    id: "infinite",
+    label: "The Infinite",
+    description: "The universe, existence, and everything in between",
   },
   {
-    id: "philosophy",
-    label: "philosophy",
-    description: "questions with no answers, answers with no questions",
+    id: "rumination",
+    label: "Rumination",
+    description: "Imaginative or philosophical perceptions of something!",
   },
   {
-    id: "surroundings",
-    label: "surroundings",
-    description: "ordinary moments that refused to stay ordinary",
+    id: "chronicles",
+    label: "Chronicles",
+    description: "Evocative accounts of particular moments/incidents!",
   },
   {
-    id: "god",
-    label: "god",
-    description: "devotion, doubt, and the space between",
+    id: "yearnings",
+    label: "Yearnings",
+    description: "Deep desires of my heart, that are not yet mine!",
   },
   {
-    id: "persons",
-    label: "persons",
-    description: "people observed from a careful distance",
+    id: "personae",
+    label: "Personae",
+    description: "Little literary snapshots of people. Yes, they exist!",
   },
   {
-    id: "random",
-    label: "random",
-    description: "the voice spoke and this is what came out",
+    id: "emanations",
+    label: "Emanations",
+    description: "Random things that emerge out of me!",
   },
   // Add more galaxies here as needed
 
   {
     id: "a-trilogy",
-    label: "a-trilogy",
+    label: "A trilogy",
     description: "I tried three pieces that are connected",
   },
 
     {
     id: "kannada",
-    label: "ಕನ್ನಡ ಪದ್ಯಗಳು",
+    label: "ಕನ್ನಡದಲ್ಲಿ",
     description: "Bariyod kasta, but try madak yenu :p",
+  },
+
+    {
+    id: "unseen",
+    label: "The Unseen",
+    description: "My idea of God!",
+  },
+
+  {
+    id: "wilderness",
+    label: "Wilderness",
+    description: "The beauty of nature & its beings and the thoughts they provoke!",
   },
 ];
 

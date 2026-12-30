@@ -36,9 +36,9 @@ const questions = [
   },
   {
     id: 4,
-    question: "Should I read it?",
+    question: "Should you read it?",
     answer:
-      "I have no idea. The poems are neither good nor bad. They resonate based on your emotional state and mine when I penned them down. So if you can relate, it's great — else it's a waste of time.",
+      "I have no idea. The poems are neither good nor bad. They resonate based on your emotional state and mine when I penned them down. So if you can relate, it's great — else idk, your choice!",
   },
   {
     id: 5,
