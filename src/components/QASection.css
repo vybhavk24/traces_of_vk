@@ -168,3 +168,8 @@
     padding-left: 1rem;
   }
 }
+
+.qa-section {
+  padding-top: var(--space-section);
+  gap: var(--space-section);
+}

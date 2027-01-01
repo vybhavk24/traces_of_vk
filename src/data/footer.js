@@ -16,7 +16,7 @@ const footerData = {
   contact: [
     {
       label: "instagram",
-      href: "https://www.instagram.com/vybhavk_gowda?igsh=bTU1OWhtYzc2YzVn", // ← replace
+      href: "https://www.instagram.com/whybhav_gowda?gwpx=bTU1OWhtYzc2YzVn&utm_source=qr", // ← replace
       display: "whybhav_gowda",                   // ← replace
     },
     {

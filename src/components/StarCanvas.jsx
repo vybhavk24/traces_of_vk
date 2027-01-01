@@ -12,9 +12,12 @@ export default function StarCanvas() {
     const stars = [];
     const STAR_COUNT = 220;
 
+    // The canvas is position: fixed, so it only ever needs to cover the
+    // viewport. Sizing it to the full page height (as before) made the
+    // browser squash the drawing into the screen, flattening stars into dashes.
     function resize() {
       canvas.width = window.innerWidth;
-      canvas.height = document.body.scrollHeight;
+      canvas.height = window.innerHeight;
     }
 
     function createStars() {
@@ -45,19 +48,22 @@ export default function StarCanvas() {
       animationId = requestAnimationFrame(draw);
     }
 
+    function handleResize() {
+      // Ignore height-only changes (mobile address bar hiding while scrolling)
+      // so the stars don't reshuffle mid-scroll.
+      if (window.innerWidth === canvas.width) return;
+      resize();
+      createStars();
+    }
+
     resize();
     createStars();
     animationId = requestAnimationFrame(draw);
-
-    const resizeObserver = new ResizeObserver(() => {
-      resize();
-      createStars();
-    });
-    resizeObserver.observe(document.body);
+    window.addEventListener("resize", handleResize);
 
     return () => {
       cancelAnimationFrame(animationId);
-      resizeObserver.disconnect();
+      window.removeEventListener("resize", handleResize);
     };
   }, []);
 

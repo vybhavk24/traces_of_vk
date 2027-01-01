@@ -1,5 +1,6 @@
 import StarCanvas from "../components/StarCanvas";
 import Hero from "../components/Hero";
+import About from "../components/About";
 import QASection from "../components/QASection";
 import CosmicPoems from "../components/CosmicPoems";
 import Footer from "../components/Footer";
@@ -11,6 +12,7 @@ export default function HomePage() {
       <StarCanvas />
       <div className="app__content">
         <Hero />
+        <About />
         <QASection />
         <CosmicPoems />
         <Footer />

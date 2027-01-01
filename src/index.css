@@ -2,7 +2,7 @@
    DESIGN TOKENS
    Change these to retheme the entire site.
 ───────────────────────────────────────────── */
-@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Jost:wght@300;400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Jost:wght@300;400&family=Noto+Serif+Kannada:wght@300;400&family=Noto+Sans+Kannada:wght@300;400&display=swap');
 
 :root {
   /* Colors */
@@ -11,9 +11,12 @@
   --color-muted: #9d96b0;
   --color-accent: #c4b5e8;
 
-  /* Typography */
-  --font-display: 'Cormorant Garamond', Georgia, serif;
-  --font-body: 'Jost', sans-serif;
+  /* Typography
+     English glyphs use the first font in each list.
+     Kannada glyphs fall through to the Noto Kannada font. */
+  --font-display: 'Cormorant Garamond', 'Noto Serif Kannada', Georgia, serif;
+  --font-body: 'Jost', 'Noto Sans Kannada', sans-serif;
+  --space-section: 7rem;
 }
 
 /* ─────────────────────────────────────────────
@@ -36,7 +39,6 @@ body {
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
 
-  /* Subtle deep-space gradient behind stars */
   background-image:
     radial-gradient(ellipse at 20% 10%, rgba(60, 30, 100, 0.18) 0%, transparent 60%),
     radial-gradient(ellipse at 80% 80%, rgba(20, 10, 60, 0.22) 0%, transparent 60%);
@@ -55,4 +57,8 @@ body {
   background: var(--color-accent);
   opacity: 0.3;
   border-radius: 999px;
+}
+
+@media (max-width: 480px) {
+  :root { --space-section: 5rem; }
 }
