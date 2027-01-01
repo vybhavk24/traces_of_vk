@@ -1,25 +1,30 @@
 const poem = {
   id: "001",
-  title: "she reads in the rain",
+  title: "she...",
 
-  body: `she sits by the window
-with a book she won't finish,
-the rain does most of the reading —
-tracing lines she hasn't reached yet.
+  body: `But You, You're different..
+She: How?
 
-I watched her turn a page
-she'd already forgotten,
-and thought —
-some people are bookmarks
-in stories that were never theirs.`,
+Most people are just noise,
+Less people are just words,
+Few people are just feelings,
+But you... you are a poetry!
 
-  mood: "quietly melancholic",
-  themes: ["love", "observation"],
-  origin: "saw a girl at a café reading in the window seat while it rained outside. she looked like she belonged to that moment more than to anyone.",
-  date: "2024-03",
+You're a song that tickles my heart,
+And a music that soothes my soul!
 
-  galaxy: "she",
-  sequence: null,
+That's why Dostoevsky said:
+"People. People. Endless noise. And I am so tired"
+I bet if he had met you,
+He would have shut up and listened!`,
+
+mood: "nil",
+themes: ["she"],
+origin: "she doesn't need one!",
+date: "2024-10",
+
+galaxy: "she",
+sequence: null,
 };
 
 export default poem;

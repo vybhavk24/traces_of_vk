@@ -1,29 +1,42 @@
 const poem = {
   id: "002",
-  title: "the universe doesn't know your name",
+  title: "there is still love",
 
-  body: `somewhere between two galaxies
+  body: `Somewhere between two galaxies,
 that will never collide,
-your heartbreak is happening.
+her name is whispered,
+and a heart blushes.
 
-the stars don't pause for it.
-the light that left them
-a million years ago
-arrives tonight, indifferent,
-beautiful.
+And somewhere between,
+the beginning of time,
+and the end of forever,
+there exists a moment,
+where I find her
+and everything stays still.
 
-and somehow that makes it
-easier to breathe —
-that the cosmos owes you nothing
-and still shows up every night.`,
+But in the chasm between,
+a heartbreak is happening.
 
-  mood: "expansive, strangely comforting",
-  themes: ["cosmos", "existence", "philosophy"],
-  origin: "lying on the terrace at 2am, looking up. felt both insignificant and completely free.",
-  date: "2024-07",
+Luckily, the stars won't pause for it.
+The light that left them,
+a million years ago,
+might arrive tomorrow,
+indifferent, beautiful.
 
-  galaxy: "cosmos",
-  sequence: null,
+The light which leaves the star,
+and a love which leaves the heart,
+might reach her, someday,
+indifferent, beautiful.
+
+...there is still love.`,
+
+mood: "nil",
+themes: ["nil"],
+origin: "don't remember",
+date: "2026-08",
+
+galaxy: "infinite",
+sequence: null,
 };
 
 export default poem;

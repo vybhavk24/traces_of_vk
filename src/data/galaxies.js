@@ -23,8 +23,8 @@ const galaxies = [
     description: "The universe, existence, and everything in between",
   },
   {
-    id: "rumination",
-    label: "Rumination",
+    id: "reveries",
+    label: "Reveries",
     description: "Imaginative or philosophical perceptions of something!",
   },
   {
@@ -71,6 +71,12 @@ const galaxies = [
     id: "wilderness",
     label: "Wilderness",
     description: "The beauty of nature & its beings and the thoughts they provoke!",
+  },
+
+    {
+    id: "ripples",
+    label: "Ripples",
+    description: "Thoughts that emerge out of singularity and exist on their own",
   },
 ];
 
