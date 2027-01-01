@@ -1,5 +1,6 @@
 .galaxy-page {
   min-height: 100vh;
+  min-height: 100svh;
   position: relative;
 }
 
@@ -27,7 +28,7 @@
   letter-spacing: 0.18em;
   text-transform: lowercase;
   color: var(--color-accent);
-  opacity: 0.6;
+  opacity: 0.7;
   transition: opacity 0.3s ease;
   display: inline-block;
   margin-bottom: 4rem;
@@ -65,11 +66,11 @@
 
 .galaxy-page__count {
   font-family: var(--font-body);
-  font-size: 0.7rem;
+  font-size: 0.72rem;
   letter-spacing: 0.2em;
   text-transform: uppercase;
   color: var(--color-accent);
-  opacity: 0.5;
+  opacity: 0.7;
   margin-top: 0.25rem;
 }
 
@@ -137,10 +138,10 @@
 
 .galaxy-poem-row__mood {
   font-family: var(--font-body);
-  font-size: 0.65rem;
+  font-size: 0.72rem;
   letter-spacing: 0.15em;
   color: var(--color-accent);
-  opacity: 0.4;
+  opacity: 0.7;
   text-transform: lowercase;
   white-space: nowrap;
   flex-shrink: 0;
@@ -156,11 +157,11 @@
 
 .galaxy-sequence__name {
   font-family: var(--font-body);
-  font-size: 0.65rem;
+  font-size: 0.72rem;
   letter-spacing: 0.25em;
   text-transform: uppercase;
   color: var(--color-accent);
-  opacity: 0.45;
+  opacity: 0.7;
   padding: 1.5rem 0 0.5rem;
 }
 
@@ -178,9 +179,9 @@
 
 .galaxy-poem-row__order {
   font-family: var(--font-body);
-  font-size: 0.65rem;
+  font-size: 0.72rem;
   color: var(--color-accent);
-  opacity: 0.4;
+  opacity: 0.7;
   flex-shrink: 0;
   letter-spacing: 0.1em;
   min-width: 16px;
@@ -189,6 +190,7 @@
 /* Empty state */
 .galaxy-page--empty .galaxy-page__content {
   min-height: 100vh;
+  min-height: 100svh;
   display: flex;
   flex-direction: column;
   align-items: center;

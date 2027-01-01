@@ -1,5 +1,6 @@
 .hero {
   min-height: 100vh;
+  min-height: 100svh;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -23,7 +24,7 @@
   letter-spacing: 0.3em;
   text-transform: lowercase;
   color: var(--color-accent);
-  opacity: 0.6;
+  opacity: 0.7;
   margin-bottom: 1.5rem;
 }
 

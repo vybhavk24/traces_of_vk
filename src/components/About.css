@@ -1,10 +1,10 @@
 .about {
   max-width: 680px;
   margin: 0 auto;
-  padding: 8rem 2rem 0;
+  padding: var(--space-section) 2rem 0;
   display: flex;
   flex-direction: column;
-  gap: 2.5rem;
+  gap: 1.6rem;
 }
 
 .about-reveal {
@@ -18,21 +18,29 @@
   transform: translateY(0);
 }
 
+/* Heading — same size/font as the Q&A questions */
 .about__heading {
   font-family: var(--font-display);
-  font-size: clamp(1.4rem, 4vw, 2.2rem);
+  font-size: var(--text-heading);
   font-weight: 400;
   color: var(--color-text);
   line-height: 1.2;
 }
 
-.about__intro {
-  font-family: var(--font-display);
-  font-size: clamp(1.3rem, 2.8vw, 1.5rem);
-  font-weight: 300;
-  color: var(--color-text);
-  line-height: 1.5;
+/* Intro, lines and outro all share ONE body style (same as Q&A answers).
+   Only the colour differs. */
+.about__intro,
+.about__line,
+.about__outro {
+  font-family: var(--font-body);
+  font-size: var(--text-body);
+  font-style: italic;
+  line-height: 1.85;
 }
+
+.about__intro { color: var(--color-text); }
+.about__line  { color: var(--color-muted); }
+.about__outro { color: var(--color-text); }
 
 .about__lines {
   display: flex;
@@ -42,22 +50,10 @@
   border-left: 1px solid rgba(196, 181, 232, 0.15);
 }
 
-.about__line {
-  font-family: var(--font-body);
-  font-size: clamp(0.95rem, 2vw, 1.1rem);
-  font-style: italic;
-  color: var(--color-muted);
-  line-height: 1.8;
-}
-
-.about__outro {
-  font-family: var(--font-display);
-  font-size: clamp(1.1rem, 2.4vw, 1.4rem);
-  font-style: italic;
-  font-weight: 300;
-  color: var(--color-text);
-  opacity: 0.85;
-  line-height: 1.6;
+.about__outro-block {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
 }
 
 .about__handoff {
@@ -65,32 +61,16 @@
   font-size: 0.8rem;
   letter-spacing: 0.15em;
   color: var(--color-accent);
-  opacity: 0.6;
-  margin-top: 1rem;
+  opacity: 0.7;
 }
 
 /* ── Tablet ── */
 @media (max-width: 768px) {
-  .about { padding: 6rem 1.75rem 0; gap: 2rem; }
+  .about { padding-left: 1.75rem; padding-right: 1.75rem; }
 }
 
 /* ── Mobile ── */
 @media (max-width: 480px) {
-  .about { padding: 5rem 1.25rem 0; }
+  .about { padding-left: 1.25rem; padding-right: 1.25rem; }
   .about__lines { padding-left: 1rem; }
-}
-
-.about__outro-block {
-  display: flex;
-  flex-direction: column;
-  gap: 0.3rem;
-}
-
-.about {
-  padding-top: var(--space-section);
-  gap: 2rem;
-}
-
-.about__handoff {
-  margin-top: 0;
 }

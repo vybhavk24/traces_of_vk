@@ -25,7 +25,7 @@ const footerData = {
       display: "vybhavk877@gmail.com",                // ← replace
     },
   ],
-  lastUpdated: "June 2026",   // ← update this when you add new poems
+  lastUpdated: "January 2027",   // ← update this when you add new poems
   credit: "imagined by me. built by claude.",
   closing: "— vk",
 };

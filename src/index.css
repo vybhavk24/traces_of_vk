@@ -8,7 +8,7 @@
   /* Colors */
   --color-bg: #07070f;
   --color-text: #e8e4f0;
-  --color-muted: #9d96b0;
+  --color-muted: #b3adc6;
   --color-accent: #c4b5e8;
 
   /* Typography
@@ -17,6 +17,11 @@
   --font-display: 'Cormorant Garamond', 'Noto Serif Kannada', Georgia, serif;
   --font-body: 'Jost', 'Noto Sans Kannada', sans-serif;
   --space-section: 7rem;
+
+  /* Shared text sizes — used by the About section AND the Q&A section
+     so the two always match. Change here to resize both. */
+  --text-heading: clamp(1.3rem, 4.5vw, 2.2rem);
+  --text-body: clamp(0.95rem, 2vw, 1.1rem);
 }
 
 /* ─────────────────────────────────────────────
@@ -30,6 +35,7 @@
 
 html {
   scroll-behavior: smooth;
+  overflow-x: hidden;   /* safety net: the page never scrolls sideways */
 }
 
 body {
@@ -39,6 +45,16 @@ body {
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
 
+}
+
+/* Deep-space glow. Fixed to the screen so it stays put on long pages
+   and can never repeat or show a seam. */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
   background-image:
     radial-gradient(ellipse at 20% 10%, rgba(60, 30, 100, 0.18) 0%, transparent 60%),
     radial-gradient(ellipse at 80% 80%, rgba(20, 10, 60, 0.22) 0%, transparent 60%);

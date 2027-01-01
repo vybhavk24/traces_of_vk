@@ -1,5 +1,6 @@
 .poem-page {
   min-height: 100vh;
+  min-height: 100svh;
   position: relative;
 }
 
@@ -28,7 +29,7 @@
   text-transform: lowercase;
   color: var(--color-accent);
   text-decoration: none;
-  opacity: 0.6;
+  opacity: 0.7;
   transition: opacity 0.3s ease;
   margin-bottom: 5rem;
 }
@@ -60,12 +61,12 @@
   font-style: italic;
   color: var(--color-text);
   line-height: 2;
-  white-space: pre-wrap;
-  word-break: break-word;
+  white-space: pre-wrap;      /* keep line breaks, but let long lines wrap */
+  overflow-wrap: break-word;
+  max-width: 100%;
   border: none;
   background: none;
   padding: 0;
-  white-space: pre;
 }
 
 /* Metadata — quiet, below the poem */
@@ -88,11 +89,11 @@
 }
 
 .poem-page__meta-label {
-  font-size: 0.68rem;
+  font-size: 0.72rem;
   letter-spacing: 0.2em;
   text-transform: uppercase;
   color: var(--color-accent);
-  opacity: 0.5;
+  opacity: 0.7;
   min-width: 60px;
   flex-shrink: 0;
 }
@@ -108,6 +109,7 @@
   align-items: center;
   justify-content: center;
   min-height: 100vh;
+  min-height: 100svh;
   gap: 2rem;
   text-align: center;
 }
@@ -176,11 +178,11 @@
 /* Series label */
 .poem-page__series {
   font-family: var(--font-body);
-  font-size: 0.65rem;
+  font-size: 0.72rem;
   letter-spacing: 0.22em;
   text-transform: uppercase;
   color: var(--color-accent);
-  opacity: 0.5;
+  opacity: 0.7;
   margin-bottom: 1.5rem;
 }
 

@@ -30,11 +30,6 @@ function GalaxyCluster({ galaxy, poemCount, position, index }) {
       onClick={() => navigate(`/galaxy/${galaxy.id}`)}
       onMouseEnter={() => setHovered(true)}
       onMouseLeave={() => setHovered(false)}
-      onTouchStart={() => setHovered(true)}
-      onTouchEnd={() => {
-        setTimeout(() => setHovered(false), 400);
-        navigate(`/galaxy/${galaxy.id}`);
-      }}
       aria-label={`Enter ${galaxy.label} — ${poemCount} poem${poemCount !== 1 ? "s" : ""}`}
     >
       {/* Cluster of mini dots suggesting many stars */}
