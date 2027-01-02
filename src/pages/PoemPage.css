@@ -47,7 +47,7 @@
 .poem-page__title {
   font-family: var(--font-display);
   font-size: clamp(1.8rem, 5vw, 3rem);
-  font-weight: 400;
+  font-weight: 500;
   color: var(--color-text);
   line-height: 1.15;
   letter-spacing: -0.01em;
@@ -56,11 +56,11 @@
 /* pre preserves line breaks exactly as written */
 .poem-page__body {
   font-family: var(--font-display);
-  font-size: clamp(1rem, 2.5vw, 1.2rem);
-  font-weight: 300;
+  font-size: var(--text-poem);
+  font-weight: 500;
   font-style: italic;
   color: var(--color-text);
-  line-height: 2;
+  line-height: 1.9;
   white-space: pre-wrap;      /* keep line breaks, but let long lines wrap */
   overflow-wrap: break-word;
   max-width: 100%;
@@ -80,7 +80,7 @@
 
 .poem-page__meta-item {
   font-family: var(--font-body);
-  font-size: 0.82rem;
+  font-size: 0.95rem;
   color: var(--color-muted);
   line-height: 1.6;
   display: flex;
