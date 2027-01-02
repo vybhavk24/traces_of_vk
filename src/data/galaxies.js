@@ -40,7 +40,7 @@ const galaxies = [
   {
     id: "personae",
     label: "Personae",
-    description: "Little literary snapshots of people. Yes, they exist!",
+    description: "Inspired by the nature/quality of people!",
   },
   {
     id: "emanations",

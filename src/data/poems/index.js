@@ -37,6 +37,17 @@ import poem016 from "./016";
 import poem017 from "./017";
 import poem018 from "./018";
 import poem019 from "./019";
+import poem020 from "./020";
+import poem021 from "./021";
+import poem022 from "./022";
+import poem023 from "./023";
+import poem024 from "./024";
+import poem025 from "./025";
+import poem026 from "./026";
+import poem027 from "./027";
+import poem028 from "./028";
+import poem029 from "./029";
+import poem030 from "./030";
 
 const poems = [
   poem001,
@@ -58,6 +69,17 @@ const poems = [
   poem017,
   poem018,
   poem019,
+  poem020,
+  poem021,
+  poem022,
+  poem023,
+  poem024,
+  poem025,
+  poem026,
+  poem027,
+  poem028,
+  poem029,
+  poem030,
 
 ];
 
